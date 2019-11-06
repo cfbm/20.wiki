@@ -14,7 +14,7 @@ To enable `Offline Mode` in Origin, click on "Origin" at the top and choose "Go 
 2. Download the latest mod package [here](https://github.com/cfbm/20/releases) (the zip file at the top of assets for the latest release)
 3. Unzip the mod package. This can be done with programs like [winrar](https://www.rarlab.com/download.htm) or [7zip](https://www.7-zip.org/)
 4. Open Frosty Mod Manager
-5. When asked to select a configuration, press the _New_ button
+5. When asked to select a configuration, press the `New` button
 6. Navigate to the location of `madden20.exe` and select it. The most common location for this is `C:\Program Files (x86)\Origin Games\Madden NFL 20`, but that is not always the case. Do **NOT** select the trial executable _(madden20_trial.exe)_!
 7. In Frosty Mod Manager, click on `Import Mods(s)` in the bottom left corner.
 8. Navigate and select the `CFBM20.fbmod`.
