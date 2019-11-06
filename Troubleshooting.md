@@ -13,6 +13,11 @@ If you are following all of those instructions, see if you can find your problem
 
 ## Frosty Mod Manager Errors
 
+### `Frosty has detected the presence of a Live Content Update.`
+
+To fix this issue, run `Delete_LiveContent.exe` which is included in the download for CFBM20. This does not break the base game and is completely safe to do.
+
+
 ### `The requested operation requires increased privileges`
 
 Check that you have Administrative Rights and Permissions over Frosty Mod Manager/Editor AND Madden
