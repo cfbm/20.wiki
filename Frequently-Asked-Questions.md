@@ -39,6 +39,11 @@ No, the list of teams is final.
 
 No, this mod will not work on Madden 19. You will have to use CFBM19 on that version of Madden.
 
+***
+
+### Does this mod include college overtime rules?
+
+No, this mod does not include college overtime rules. We know that the QB1 mode has it in the first 2 games, but we were not able to figure out how to get the ruleset out of the mode.
 
 ***
 
