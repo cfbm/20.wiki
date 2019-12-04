@@ -53,7 +53,7 @@ You need to load the roster. To do this, make sure you have done the following w
 2. Navigate to `This PC/Documents/Madden NFL 20/settings`
 3. Paste the roster file there
 
-Then in Madden, go th `Load and Delete Files` and select the *ROSTER-CFBM20* file
+Then in Madden, go to `Load and Delete Files` and select the *ROSTER-CFBM20* file
 
 ### Trying to go into Settings crashes the game
 
