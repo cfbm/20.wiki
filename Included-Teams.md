@@ -1,5 +1,6 @@
 * Alabama          
-* Auburn           
+* Auburn    
+* Baylor       
 * Boise State      
 * Clemson          
 * Florida          
@@ -11,7 +12,8 @@
 * LSU       
 * Miami (FL)
 * Michigan         
-* Michigan State   
+* Michigan State  
+* Minnesota 
 * Nebraska
 * Northwestern
 * Notre Dame       
@@ -23,11 +25,14 @@
 * Stanford 
 * Tennessee        
 * Texas 
-* Texas A&M           
+* Texas A&M  
+* Texas Tech         
 * UCF              
 * UCLA             
-* USC              
+* USC     
+* Utah         
 * Washington  
+* Washington State
 * West Virginia    
 * Wisconsin        
 
