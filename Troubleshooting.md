@@ -47,18 +47,13 @@ Lastly, make sure that you have Admin rights and permissions over Frost Mod Mana
 
 ### None of the team names are loaded. I just see NFL names.
 
-You need to load the roster. To do this, download the latest one from EA Share:
+You need to load the roster. To do this, make sure you have done the following with the roster file included with the download:
 
-1. Navigate to the Setting Cog
-2. Select `Share & Manage Files`
-3. Select `Download Community Files`
-4. Search _(Y button)_ for user ID "dweeks83"
-5. Select `CFBM20` and download
-6. Go back to `Share & Manage File`
-7. Select `Load and Delete Files`
-8. Load `ROSTER-CFBM20`
+1. Copy the `ROSTER-CFBM20` file
+2. Navigate to `This PC/Documents/Madden NFL 20/settings`
+3. Paste the roster file there
 
-The latest roster should be loaded. You may have to go to `Load and Delete Files` every time you open Madden. The roster file is also included with the download for the mod, but that is not guarenteed to be the latest one.
+Then in Madden, go th `Load and Delete Files` and select the *ROSTER-CFBM20* file
 
 ### Trying to go into Settings crashes the game
 
