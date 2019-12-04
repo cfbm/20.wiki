@@ -34,7 +34,7 @@ The mod package includes a roster file for you to use. Here are the steps to use
 2. Navigate to `This PC/Documents/Madden NFL 20/settings`
 3. Paste the roster file there
 
-Then in Madden, go to `Load and Delete Files` and select the *ROSTER-CFBM20* file
+Then in Madden, go to `Load and Delete Files` and load `ROSTER-CFBM20` under the `Rosters` tab
 
 ## Problems?
 
