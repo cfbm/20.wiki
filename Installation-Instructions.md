@@ -34,18 +34,7 @@ The mod package includes a roster file for you to use. Here are the steps to use
 2. Navigate to `This PC/Documents/Madden NFL 20/settings`
 3. Paste the roster file there
 
-And that is it! However, this is not always guaranteed to be the latest version. To guarantee that you have the latest version of the roster, you can load it from Community Files in-game. Here is how to do that:
-
-1. Navigate to the Setting Cog
-2. Select `Share & Manage Files`
-3. Select `Download Community Files`
-4. Search _(Y button)_ for user ID "dweeks83"
-5. Select the `CFBM20` Roster and download
-6. Go back to `Share & Manage Files`
-7. Select `Load and Delete Files`
-8. Load the `CFBM20` roster
-
-The latest roster should be loaded. You may have to go to `Load and Delete Files` every time you open Madden.
+Then in Madden, go to `Load and Delete Files` and select the *ROSTER-CFBM20* file
 
 ## Problems?
 
