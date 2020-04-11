@@ -5,15 +5,19 @@
 * Clemson          
 * Florida          
 * Florida State    
-* Georgia                   
+* Georgia
+* Iowa                   
 * Iowa State 
 * Kansas
-* Kentucky   
+* Kansas State
+* Kentucky 
+* Louisville  
 * LSU       
 * Miami (FL)
 * Michigan         
 * Michigan State  
 * Minnesota 
+* Mizzou
 * Nebraska
 * Northwestern
 * Notre Dame       
@@ -30,7 +34,8 @@
 * UCF              
 * UCLA             
 * USC     
-* Utah         
+* Utah   
+* Virginia      
 * Washington  
 * Washington State
 * West Virginia    
