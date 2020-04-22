@@ -10,7 +10,7 @@ The only thing that it is recommended that you do within Origin is enable `Offli
 To enable `Offline Mode` in Origin, click on "Origin" at the top and choose "Go offline". It is that simple. 
 
 ### Frosty Mod Manager Setup
-1. Download and install Frosty Mod Manager [here](https://frostytoolsuitedev.gitlab.io/downloads.html)
+1. Download and install Frosty Mod Manager [here](https://frostytoolsuite.com/downloads.html)
 2. Download the latest mod package [here](https://github.com/cfbm/20/releases) (the zip file at the top of assets for the latest release)
 3. Unzip the mod package. This can be done with programs like [winrar](https://www.rarlab.com/download.htm) or [7zip](https://www.7-zip.org/)
 4. Open Frosty Mod Manager
