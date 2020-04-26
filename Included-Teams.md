@@ -1,4 +1,5 @@
-* Alabama          
+* Alabama
+* Arizona State          
 * Auburn    
 * Baylor       
 * Boise State      
@@ -17,18 +18,22 @@
 * Michigan         
 * Michigan State  
 * Minnesota 
+* Mississippi State
 * Mizzou
 * Nebraska
 * Northwestern
+* North Carolina
 * Notre Dame       
 * Ohio State       
 * Oklahoma         
 * Ole Miss         
 * Oregon 
-* Penn State           
+* Penn State
+* South Carolina           
 * Stanford 
 * Tennessee        
-* Texas 
+* Texas
+* TCU 
 * Texas A&M  
 * Texas Tech         
 * UCF              
